@@ -1,15 +1,17 @@
+import Image from "next/image";
+
 export default function ToursPage() {
   const tours = [
     {
       id: 1,
       name: "Gates of the Arctic / Kobuk Valley Combo",
       duration: "Full Day Tour • Arctic Explorer",
-      description: "Experience two pristine national parks in one adventure—remote alpine peaks and vast sand dunes.",
+      description: "Experience two pristine national parks in one adventure: remote alpine peaks and vast sand dunes.",
       image: "/images/summer_2026/gates_arctic_kobuk.jpeg",
       highlights: ["National Park access", "Alpine & dunes"],
       passengers: 3,
       icon: "🏔️",
-      fullDescription: "Combine two of Alaska's most spectacular national parks in one unforgettable journey. Gates of the Arctic features towering peaks and pristine valleys with exclusive air access, while Kobuk Valley showcases the Great Kobuk Sand Dunes—the largest active sand dunes in the Arctic. This full-day adventure offers unmatched diversity in landscape and wildlife viewing opportunities."
+      fullDescription: "Combine two of Alaska's most spectacular national parks in one unforgettable journey. Gates of the Arctic features towering peaks and pristine valleys with exclusive air access, while Kobuk Valley showcases the Great Kobuk Sand Dunes, the largest active sand dunes in the Arctic. This full-day adventure offers unmatched diversity in landscape and wildlife viewing opportunities."
     },
     {
       id: 2,
@@ -31,7 +33,7 @@ export default function ToursPage() {
       highlights: ["Mining & exploration support", "Remote property access", "Professional logistics"],
       passengers: 3,
       icon: "🚁",
-      fullDescription: "Whether you're running a remote mining claim, accessing a backcountry property, or mounting a wilderness expedition, Sven brings deep local knowledge and professional precision to every flight. From landing site assessment to full cargo and crew logistics, this isn't just a charter — it's a working partnership with a pilot who's flown Alaska's Interior and Arctic for years. Trusted by local operators, miners, and explorers across the region."
+      fullDescription: "Whether you're running a remote mining claim, accessing a backcountry property, or mounting a wilderness expedition, Sven brings deep local knowledge and professional precision to every flight. From landing site assessment to full cargo and crew logistics, this isn't just a charter, it's a working partnership with a pilot who's flown Alaska's Interior and Arctic for years. Trusted by local operators, miners, and explorers across the region."
     },
     {
       id: 4,
@@ -53,13 +55,13 @@ export default function ToursPage() {
       highlights: ["Chena Hotsprings access", "River valley views"],
       passengers: 3,
       icon: "🏖️",
-      fullDescription: "Fly the Chena River valley to one of Alaska's most beloved destinations — Chena Hotsprings. This scenic loop showcases the lush Interior wilderness in summer or the frozen river corridor in winter, and lands you at the historic resort for a soak before the flight back. A favourite with locals and visitors alike."
+      fullDescription: "Fly the Chena River valley to one of Alaska's most beloved destinations: Chena Hotsprings. This scenic loop showcases the lush Interior wilderness in summer or the frozen river corridor in winter, and lands you at the historic resort for a soak before the flight back. A favourite with locals and visitors alike."
     },
     {
       id: 6,
       name: "Custom Adventures",
       duration: "Flexible • Your Vision",
-      description: "Fully customized for your interests—fishing, hunting, expeditions & more.",
+      description: "Fully customized for your interests: fishing, hunting, expeditions and more.",
       image: "/images/summer_2026/custom_tour.jpeg",
       highlights: ["Fishing & hunting", "Remote access"],
       passengers: 3,
@@ -79,10 +81,16 @@ export default function ToursPage() {
         <div className="tours-grid">
           {tours.map((tour) => (
             <div key={tour.id} id={`tour-${tour.id}`} className="tour-card">
-              <div
-                className="tour-image"
-                style={{ backgroundImage: `url('${tour.image}')` }}
-              />
+              <div className="tour-image">
+                <Image
+                  src={tour.image}
+                  alt={tour.name}
+                  fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                  style={{ objectFit: "cover" }}
+                  loading="lazy"
+                />
+              </div>
               <div className="tour-info">
                 <div>
                   <h3>{tour.name}</h3>
