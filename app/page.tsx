@@ -7,7 +7,7 @@ export default function Home() {
       name: "Gates of the Arctic / Kobuk Valley Combo",
       duration: "Full Day Tour • Arctic Explorer",
       description: "Experience two pristine national parks in one adventure—remote alpine peaks and vast sand dunes.",
-      image: "/images/national_park/gates_of_the_arctic2.jpeg",
+      image: "/images/summer_2026/gates_arctic_kobuk.jpeg",
       highlights: ["National Park access", "Alpine & dunes"],
       passengers: 3,
       icon: "🏔️",
@@ -17,17 +17,17 @@ export default function Home() {
       name: "Arctic Circle Flight",
       duration: "2-3 Hours • Bucket List",
       description: "Cross the Arctic Circle and earn an official certificate.",
-      image: "/images/winter_flying/winter_flying2.jpeg",
+      image: "/images/summer_2026/arctic_circle.jpeg",
       highlights: ["Arctic Circle crossing", "Official certificate"],
       passengers: 3,
       icon: "🎯",
     },
     {
       id: 3,
-      name: "Remote Support / Logistics",
+      name: "Remote Support / Logistics / Exploration / Mining",
       duration: "Custom Duration • Expedition Support",
       description: "Professional aerial support for remote properties, mining operations, and wilderness access. Full logistics and landing coordination.",
-      image: "/images/winter_flying/winter_flying1.jpeg",
+      image: "/images/summer_2026/remote_support.jpeg",
       highlights: ["Remote property access", "Professional logistics"],
       passengers: 3,
       icon: "🚁",
@@ -37,17 +37,17 @@ export default function Home() {
       name: "Denali Vista",
       duration: "3-4 Hours • Mountain Majesty",
       description: "View North America's tallest mountain from the air.",
-      image: "/images/winter_flying/winter_flying5.jpeg",
+      image: "/images/summer_2026/denali_vista.jpeg",
       highlights: ["Mount Denali viewing", "Alaska Range scenery"],
       passengers: 3,
       icon: "⛰️",
     },
     {
       id: 5,
-      name: "White Mountains & Hotsprings",
+      name: "Chena Hotsprings",
       duration: "2-3 Hours • Scenic Loop",
-      description: "Scenic White Mountains with remote hotsprings access.",
-      image: "/images/winter_flying/winter_flying3.jpeg",
+      description: "Scenic flight to Chena Hotsprings with stunning river valley and wilderness views.",
+      image: "/images/summer_2026/white_mountain.jpeg",
       highlights: ["Mountain views", "Hotsprings access"],
       passengers: 3,
       icon: "🏖️",
@@ -57,7 +57,7 @@ export default function Home() {
       name: "Custom Adventures",
       duration: "Flexible • Your Vision",
       description: "Fully customized for your interests—fishing, hunting, expeditions & more.",
-      image: "/images/winter_flying/winter_flying4.jpeg",
+      image: "/images/summer_2026/custom_tour.jpeg",
       highlights: ["Fishing & hunting", "Remote access"],
       passengers: 3,
       icon: "🎣",
@@ -70,7 +70,7 @@ export default function Home() {
       <section
         className="hero"
         style={{
-          backgroundImage: "url('/images/winter_flying/winter_flying6.jpeg')",
+          backgroundImage: "url('/images/summer_2026/remote_support.jpeg')",
         }}
       >
         {/* Cloud Layers for Parallax Effect */}
@@ -80,9 +80,9 @@ export default function Home() {
 
         <div className="hero-content">
           <div className="hero-tag">✈️ Flightseeing Tours - Departing Fairbanks</div>
-          <h1>Fly Above the Arctic</h1>
+          <h1>Fly Interior Alaska and the Arctic</h1>
           <p>
-            Soar over the Brooks Range, Gates of the Arctic, Denali, and pristine Alaskan wilderness with a local pilot who knows every peak and valley.
+            Soar the skies with a local pilot who knows every peak and valley. From scenic flightseeing to remote mining support, and wilderness expeditions — we fly it all.
           </p>
           <div className="cta-group">
             <a href="/tours" className="cta-button cta-primary">
