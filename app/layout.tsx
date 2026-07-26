@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Syne, Fraunces, JetBrains_Mono } from "next/font/google";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
+import BookingModal from "@/components/BookingModal";
 import "./globals.css";
 
 const syne = Syne({
@@ -53,6 +54,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${syne.variable} ${fraunces.variable} ${jetbrainsMono.variable}`}>
       <body>
+        <BookingModal />
         <Navigation />
         <main className="min-h-screen">
           {children}
