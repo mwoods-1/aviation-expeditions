@@ -73,7 +73,7 @@ export default function ToursPage() {
   return (
     <main>
       <section className="tours" style={{ paddingTop: "200px" }}>
-        <h2 className="section-title">2026 Tour Experiences</h2>
+        <h2 className="section-title">2027 Tour Experiences</h2>
         <p className="section-subtitle">
           From scenic flightseeing to remote park expeditions, we offer unmatched access to Alaska's most pristine destinations
         </p>

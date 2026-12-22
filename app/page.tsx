@@ -97,7 +97,7 @@ export default function Home() {
 
       {/* Tours Section */}
       <section className="tours">
-        <h2 className="section-title">2026 Flight/Tour Experiences</h2>
+        <h2 className="section-title">2027 Flight/Tour Experiences</h2>
         <p className="section-subtitle">From scenic flightseeing to remote park expeditions...</p>
 
         <div className="tours-grid">

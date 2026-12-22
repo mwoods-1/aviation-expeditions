@@ -21,6 +21,7 @@
 - Inquiry page: sale banner replaces the "Fully Booked" one; "Caribou & Brooks Range" added to tour types and the inquiry email
 - Pop-up and banner both stop showing after April 5, 2027 (Alaska time)
 - Removed the unused waitlist function
+- Home and tours page headings changed from "2026" to "2027"
 - Tested in Chrome: desktop, mobile, closing, button link, end date. Inquiry email sending was not tested
 
 ---
