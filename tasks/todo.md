@@ -22,6 +22,7 @@
 - Pop-up and banner both stop showing after April 5, 2027 (Alaska time)
 - Removed the unused waitlist function
 - Home and tours page headings changed from "2026" to "2027"
+- Pop-up made a compact card with the site visible behind it, instead of a full-screen dark overlay
 - Tested in Chrome: desktop, mobile, closing, button link, end date. Inquiry email sending was not tested
 
 ---

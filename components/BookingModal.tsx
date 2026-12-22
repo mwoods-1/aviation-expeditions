@@ -31,8 +31,7 @@ export default function BookingModal() {
       style={{
         position: "fixed",
         inset: 0,
-        background: "rgba(4, 12, 28, 0.92)",
-        backdropFilter: "blur(10px)",
+        background: "rgba(4, 12, 28, 0.35)",
         zIndex: 1000,
         display: "flex",
         alignItems: "center",
@@ -47,9 +46,9 @@ export default function BookingModal() {
         style={{
           background: "linear-gradient(170deg, #0c1c36 0%, #081422 100%)",
           border: "1px solid rgba(0, 212, 255, 0.18)",
-          borderRadius: "20px",
-          maxWidth: "520px",
-          width: "100%",
+          borderRadius: "16px",
+          maxWidth: "380px",
+          width: "85%",
           maxHeight: "100%",
           overflowY: "auto",
           boxShadow: "0 50px 120px rgba(0,0,0,0.8), 0 0 80px rgba(0,212,255,0.05)",
@@ -83,19 +82,19 @@ export default function BookingModal() {
           style={{
             display: "block",
             width: "100%",
-            height: "clamp(120px, min(32vh, 42vw), 260px)",
+            height: "clamp(110px, 22vh, 170px)",
             objectFit: "cover",
           }}
         />
 
-        <div style={{ padding: "1.75rem 2rem 2rem" }}>
+        <div style={{ padding: "1.25rem 1.5rem 1.5rem" }}>
           <p style={{
             color: "#ffa500",
             fontSize: "0.75rem",
             fontWeight: "700",
             letterSpacing: "2px",
             textTransform: "uppercase",
-            margin: "0 0 0.75rem",
+            margin: "0 0 0.5rem",
             fontFamily: "var(--font-syne)",
           }}>
             ⚡ Flash Sale
@@ -105,11 +104,11 @@ export default function BookingModal() {
             id="caribou-sale-title"
             style={{
               fontFamily: "var(--font-fraunces)",
-              fontSize: "clamp(1.8rem, 5vw, 2.4rem)",
+              fontSize: "1.6rem",
               lineHeight: 1.1,
-              margin: "0 0 0.75rem",
+              margin: "0 0 0.5rem",
               color: "#f0f4f8",
-              letterSpacing: "-1px",
+              letterSpacing: "-0.5px",
             }}
           >
             See the Caribou from Above
@@ -117,9 +116,9 @@ export default function BookingModal() {
 
           <p style={{
             color: "#a8b8cc",
-            fontSize: "0.95rem",
-            margin: "0 0 1.25rem",
-            lineHeight: 1.6,
+            fontSize: "0.9rem",
+            margin: "0 0 1rem",
+            lineHeight: 1.5,
           }}>
             Fly with Sven over the Brooks Range on a caribou flightseeing tour. Send an inquiry for pricing and availability.
           </p>
@@ -128,8 +127,8 @@ export default function BookingModal() {
             background: "rgba(255,140,0,0.07)",
             border: "1px solid rgba(255,140,0,0.3)",
             borderRadius: "12px",
-            padding: "1rem 1.25rem",
-            marginBottom: "1.25rem",
+            padding: "0.75rem 1rem",
+            marginBottom: "1rem",
           }}>
             <p style={{
               color: "#ffa500",
@@ -142,7 +141,7 @@ export default function BookingModal() {
             </p>
             <p style={{
               fontFamily: "var(--font-fraunces)",
-              fontSize: "clamp(1.05rem, 4vw, 1.5rem)",
+              fontSize: "1.1rem",
               color: "#f0f4f8",
               margin: 0,
               lineHeight: 1.2,
@@ -157,7 +156,7 @@ export default function BookingModal() {
             style={{
               display: "block",
               textAlign: "center",
-              padding: "1rem",
+              padding: "0.8rem",
               background: "linear-gradient(135deg, #00d4ff 0%, #0099bb 100%)",
               color: "#061020",
               borderRadius: "10px",
