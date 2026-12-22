@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import DatePicker from "@/components/DatePicker";
+import { CARIBOU_SALE_END } from "@/components/BookingModal";
 
 export default function BookingPage() {
   const [formData, setFormData] = useState({
@@ -17,6 +18,11 @@ export default function BookingPage() {
   const [submitted, setSubmitted] = useState(false);
   const [submissionError, setSubmissionError] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
+  const [showSaleBanner, setShowSaleBanner] = useState(false);
+
+  useEffect(() => {
+    setShowSaleBanner(Date.now() < CARIBOU_SALE_END);
+  }, []);
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
     const { name, value } = e.target;
@@ -95,47 +101,22 @@ export default function BookingPage() {
     <main>
       <section style={{paddingTop: '200px', paddingBottom: '8rem', maxWidth: '1000px', margin: '0 auto', padding: '200px 2rem 8rem'}}>
 
-        {/* 2026 Fully Booked Banner */}
-        <div style={{
-          background: 'linear-gradient(135deg, rgba(255,140,0,0.12) 0%, rgba(255,80,0,0.08) 100%)',
-          border: '1px solid rgba(255,140,0,0.4)',
-          borderRadius: '12px',
-          padding: '1.5rem 2rem',
-          marginBottom: '2.5rem',
-          display: 'flex',
-          flexWrap: 'wrap',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          gap: '1rem',
-        }}>
-          <div>
+        {showSaleBanner && (
+          <div style={{
+            background: 'linear-gradient(135deg, rgba(255,140,0,0.12) 0%, rgba(255,80,0,0.08) 100%)',
+            border: '1px solid rgba(255,140,0,0.4)',
+            borderRadius: '12px',
+            padding: '1.5rem 2rem',
+            marginBottom: '2.5rem',
+          }}>
             <p style={{color: '#ffa500', fontWeight: '700', fontSize: '1rem', margin: '0 0 0.3rem', fontFamily: 'var(--font-syne)', letterSpacing: '0.3px'}}>
-              ⚡ 2026 Season: Fully Booked
+              ⚡ Flash Sale: Caribou Flightseeing
             </p>
             <p style={{color: '#a8b8cc', fontSize: '0.9rem', margin: 0, lineHeight: 1.6}}>
-              Sven is flying a full calendar this summer. <strong style={{color: '#f0f4f8'}}>2027 bookings open November 1st</strong> — join the waitlist for early access.
+              See the caribou and the Brooks Range from the air. <strong style={{color: '#f0f4f8'}}>Flights February 25 – April 5, 2027.</strong> Choose &ldquo;Caribou &amp; Brooks Range&rdquo; below to ask about pricing and availability.
             </p>
           </div>
-          <button
-            onClick={() => window.dispatchEvent(new CustomEvent('open-waitlist-modal'))}
-            style={{
-              padding: '0.65rem 1.4rem',
-              background: 'linear-gradient(135deg, #ffa500 0%, #ff8c00 100%)',
-              color: '#0a1428',
-              border: 'none',
-              borderRadius: '8px',
-              fontWeight: '700',
-              fontSize: '0.82rem',
-              letterSpacing: '0.6px',
-              textTransform: 'uppercase',
-              cursor: 'pointer',
-              whiteSpace: 'nowrap',
-              fontFamily: 'var(--font-syne)',
-            }}
-          >
-            Join the 2027 Waitlist
-          </button>
-        </div>
+        )}
 
         <h2 className="section-title" style={{marginBottom: '1rem'}}>Book Your Arctic Adventure</h2>
         <p className="section-subtitle" style={{marginBottom: '2rem'}}>
@@ -283,6 +264,7 @@ export default function BookingPage() {
               }}
             >
               <option value="">Select a tour...</option>
+              <option value="caribou">Caribou & Brooks Range</option>
               <option value="gates">Gates of the Arctic</option>
               <option value="kobuk">Kobuk Valley</option>
               <option value="arctic-circle">Arctic Circle Flight</option>

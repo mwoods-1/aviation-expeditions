@@ -10,6 +10,7 @@ export async function onRequestPost(context: any) {
 
     // Map tour type values to full labels
     const tourLabels: Record<string, string> = {
+      'caribou': 'Caribou & Brooks Range (Flash Sale)',
       'gates': 'Gates of the Arctic National Park',
       'kobuk': 'Kobuk Valley National Park',
       'arctic-circle': 'Arctic Circle Flight',
